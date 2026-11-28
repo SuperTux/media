@@ -34,11 +34,11 @@ There should be multiple levels that take place almost entirely underwater (like
 - **Walking/Sleeping Flames:** Jungle section/lava section of W3.
 - **Ant:** Peaceful, but if one is aggravated, then the others will also be aggravated until Tux dies or completes the level.
   
-<br><img src="images/world3/concepts/world3_enemy_concepts1.png" alt="Ant concept" width="350">
+<br><img src="../images/world3/concepts/world3_enemy_concepts1.png" alt="Ant concept" width="350">
   
 - **Moray Eel:** Hides in place in holes before lunging at Tux, not stopping until it hits a wall. When it hits a wall, it will remain stunned for a short period of time before rushing back to its hole.
 
-<br><img src="images/world3/concepts/fish_enemy_concepts.png" alt="Moray Eel" width="350">
+<br><img src="../images/world3/concepts/fish_enemy_concepts.png" alt="Moray Eel" width="350">
   
 - **Totems:** Modular enemies that can stack on top of each other. Should have numerous variants. Likely to be introduced in the jungle. Current totem variant concepts:
   - **Dart Totem:** Shoots darts at Tux when nearby.
@@ -48,7 +48,7 @@ There should be multiple levels that take place almost entirely underwater (like
 - **Pink Dolphin:** Jumps up similar to Jumping Fish, but also jumps to the side as well. Evil variant of nicer Blue Dolphins.
 - **Tikitchokwe:** Weeping Angel-type enemy sporting a humanoid wood animatronic-esque design, with a large mask similar in design to totems. Completely invulnerable.
 
-  <br><img src="images/world3/concepts/tikichakwa_concept.png" alt="Tikitchokwe concept" width="350">
+  <br><img src="../images/world3/concepts/tikichakwa_concept.png" alt="Tikitchokwe concept" width="350">
 
 - **Giant Fat Fish/Blobfish:** A giant blobby fish that you can bounce off of (similar to the old bouncy tiny fish).
 - **Smoke Bomb:** Late World 3 bomb enemy that releases a cloud of smoke on death. This cloud can be ignited by any type of fire (Tux's own fireballs, walking flames, flamethrower totem, etc.).
@@ -57,7 +57,7 @@ There should be multiple levels that take place almost entirely underwater (like
 - **Anglerfish:** Acts like a reverse Weeping Angel where if Tux looks at its light too long, it will strike. Later in the level, a variant that stalks Tux could be introduced, which forces him not to look back. Could be fun to give it an inner jaw, Alien-style, to add to its shock factor.
 - **Jungle Snail:** World 3 equivalent of Mr. Iceblock; has a unique twist of climbing on walls and ceilings, and if it detects Tux while it's still on the ceiling, the Jungle Snail drops off the ceiling and attacks Tux.
 
-   <br><img src="images/world3/concepts/jungle_snail_concept.png" alt="Jungle Snail concept" width="350">
+   <br><img src="../images/world3/concepts/jungle_snail_concept.png" alt="Jungle Snail concept" width="350">
    
 - **Guardian Totem:** An enemy that plays a bit more like a snowman before getting hit, but upon taking damage, runs and uses projectiles in a more aggressive manner. Also, could be a common enemy that activates switches upon death?
 
